@@ -1,6 +1,6 @@
-linux (6.17.1-061701.202510060945) questing; urgency=low
+linux (6.17.1-76061701.202510060945) questing; urgency=low
 
+  [ Mainline Build ]
   Mainline build at commit: v6.17.1
 
- -- Mainline Build <kernel@balboa>  Mon, 06 Oct 2025 09:45:15 +0000
-
+ -- Michael Murphy <michael@mmurphy.dev>  Thu, 09 Oct 2025 16:51:37 +0200
